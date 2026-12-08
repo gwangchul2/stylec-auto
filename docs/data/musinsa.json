@@ -65,9 +65,20 @@
    "manual": 0,
    "fail": 0,
    "skip": 0
+  },
+  {
+   "started_at": "2026-12-08 20:45:58",
+   "finished_at": "2026-12-08 20:45:59",
+   "status": "no_list",
+   "listed": 0,
+   "ok": 0,
+   "check": 0,
+   "manual": 0,
+   "fail": 0,
+   "skip": 0
   }
  ],
  "records": [],
- "updated_at": "2026-12-02 02:15:37",
+ "updated_at": "2026-12-08 20:45:59",
  "submitted_urls": []
 }
